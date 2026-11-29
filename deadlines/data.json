@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-11-22",
+  "updated_on": "2026-11-29",
   "entries": [
     {
       "id": "ofc-2027",
@@ -162,7 +162,7 @@
       "format_source": "https://cleoconference.org/2027-paper-preparation-and-requirements/",
       "note": "",
       "fit": "Integrated photonics, lasers, optical devices and quantum optics.",
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-11-29",
       "paper_ids": [],
       "target_group": null,
       "target_topic": null,
@@ -170,9 +170,9 @@
       "article_format": null,
       "deadlines": [
         {
-          "label": "Abstract & summary",
-          "date": "2026-11-23",
-          "at": "2026-11-23T23:59:00-08:00",
+          "label": "Abstract & summary (extended)",
+          "date": "2026-11-30",
+          "at": "2026-11-30T23:59:00-08:00",
           "timezone": "America/Los_Angeles",
           "source": "https://cleoconference.org/2027-call-for-papers/"
         }
@@ -189,7 +189,7 @@
       ],
       "recurrence": {
         "frequency": "annual",
-        "basis_date": "2026-11-23",
+        "basis_date": "2026-11-30",
         "basis_url": "https://cleoconference.org/2027-call-for-papers/",
         "basis_cycle": 2027
       },
@@ -1834,7 +1834,9 @@
       "note": "",
       "fit": "Concise, significant physics results; not an engineering-only performance report.",
       "verified_on": "2026-09-25",
-      "paper_ids": [],
+      "paper_ids": [
+        "liu-waveguide-cavity-quantum-memory"
+      ],
       "target_group": "letters",
       "target_topic": null,
       "journal_id": null,
@@ -2488,7 +2490,9 @@
         "patel-nanowire-quantum-dot-reflection",
         "tang-tfln-wse2-pin-photodiode",
         "wyborski-mote2-quantum-emitters",
-        "guan-wafer-pzt-wdm-transmitter"
+        "guan-wafer-pzt-wdm-transmitter",
+        "song-hypec-hybrid-photonic-chiplets",
+        "nie-hyperon-spectral-spatial-interweaver"
       ],
       "target_group": "reach",
       "target_topic": null,
@@ -2867,7 +2871,8 @@
         "henke-directional-waveguide-molecule",
         "stefszky-hybrid-sampling-benchmark",
         "stuart-er-spin-state-telecom-memory",
-        "roux-80km-chip-entanglement"
+        "roux-80km-chip-entanglement",
+        "thomas-learning-photonic-quantum-states"
       ],
       "target_group": "specialist",
       "target_topic": "quantum",
@@ -3032,7 +3037,8 @@
         "yama-gap-diamond-spin-photon-interface",
         "namdar-tfln-nongaussian-design",
         "boras-vazquez-time-encoded-qpnn",
-        "chen-quantumness-entanglement-monitoring"
+        "chen-quantumness-entanglement-monitoring",
+        "song-calibrated-qkd-dispersion-compensator"
       ],
       "target_group": "specialist",
       "target_topic": "quantum",
@@ -5896,6 +5902,80 @@
         "quantum"
       ],
       "verified_on": "2026-11-22"
+    },
+    {
+      "id": "song-hypec-hybrid-photonic-chiplets",
+      "title": "Scalable 3D hybrid integrated photonic computing chiplets",
+      "journal_id": "nature-communications",
+      "year": 2026,
+      "published_on": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41467-026-79044-0",
+      "source": "https://www.nature.com/articles/s41467-026-79044-0",
+      "topic": "Co-packaged TFLN modulation and laser-written 3D routing chiplets demonstrate a photonic graph solver; peer-reviewed accepted early publication",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "nie-hyperon-spectral-spatial-interweaver",
+      "title": "A spectral-spatial interweaver for hyperdimensional photonic computing",
+      "journal_id": "nature-communications",
+      "year": 2026,
+      "published_on": "2026-11-24",
+      "url": "https://doi.org/10.1038/s41467-026-78734-z",
+      "source": "https://www.nature.com/articles/s41467-026-78734-z",
+      "topic": "TFLN spectral-spatial interweaver and wavelength-parallel modulators for photonic computing; peak throughput and efficiency are projections",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "thomas-learning-photonic-quantum-states",
+      "title": "Learning Photonic Quantum States",
+      "journal_id": "prx-quantum",
+      "year": 2026,
+      "published_on": "2026-11-24",
+      "url": "https://doi.org/10.1103/d6k4-4xrz",
+      "source": "https://journals.aps.org/prxquantum/abstract/10.1103/d6k4-4xrz",
+      "topic": "Photonic classical-shadow estimation using randomized passive optics and photon-number measurements, demonstrated on 12- and 24-mode integrated processors",
+      "topics": [
+        "photonics",
+        "quantum"
+      ],
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "liu-waveguide-cavity-quantum-memory",
+      "title": "Efficient Integrated Quantum Memory Based on a Waveguide Cavity",
+      "journal_id": "prl",
+      "year": 2026,
+      "published_on": "2026-11-25",
+      "url": "https://doi.org/10.1103/28st-q915",
+      "source": "https://journals.aps.org/prl/abstract/10.1103/28st-q915",
+      "topic": "Pr:YSO waveguide-cavity quantum memory with 90.2% storage/retrieval efficiency for single-photon-level weak coherent pulses and 99.3% time-bin fidelity",
+      "topics": [
+        "photonics",
+        "quantum"
+      ],
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "song-calibrated-qkd-dispersion-compensator",
+      "title": "Automatically calibrated on-chip continuously tunable dispersion compensator for high-speed quantum key distribution system in networks",
+      "journal_id": "optica-quantum",
+      "year": 2026,
+      "published_on": "2026-11-24",
+      "url": "https://doi.org/10.1364/opticaq.612265",
+      "source": "https://opg.optica.org/opticaq/abstract.cfm?uri=opticaq-4-6-549",
+      "topic": "Automatically calibrated six-stage TFLN microring dispersion compensator restores interference visibility above 95% in a 1.25 GHz QKD proof of principle over 75–125 km fiber",
+      "topics": [
+        "photonics",
+        "quantum",
+        "system-control"
+      ],
+      "verified_on": "2026-11-29"
     }
   ]
 }
