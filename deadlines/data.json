@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-11-29",
+  "updated_on": "2026-11-30",
   "entries": [
     {
       "id": "ofc-2027",
@@ -1401,7 +1401,8 @@
         "chai-simulated-composite-cavity-comb",
         "yang-rf-pilot-thz-linewidth-tolerance",
         "itoh-broadband-coherent-receiver-cmrr",
-        "wu-reliability-stokes-jones-tracking"
+        "wu-reliability-stokes-jones-tracking",
+        "zhang-sisin-dual-polarization-switch"
       ],
       "target_group": "core",
       "target_topic": null,
@@ -2492,7 +2493,8 @@
         "wyborski-mote2-quantum-emitters",
         "guan-wafer-pzt-wdm-transmitter",
         "song-hypec-hybrid-photonic-chiplets",
-        "nie-hyperon-spectral-spatial-interweaver"
+        "nie-hyperon-spectral-spatial-interweaver",
+        "zeng-inas-inp-microdisk-laser"
       ],
       "target_group": "reach",
       "target_topic": null,
@@ -3144,6 +3146,50 @@
         {
           "label": "Author information",
           "url": "https://advanced.onlinelibrary.wiley.com/journal/15214095"
+        }
+      ],
+      "recurrence": null,
+      "event": null,
+      "announced_next": null,
+      "eligibility": null
+    },
+    {
+      "id": "advanced-functional-materials",
+      "title": "Advanced Functional Materials",
+      "short_name": "Advanced Functional Materials",
+      "kind": "journal",
+      "category": "journal",
+      "track": "rolling",
+      "cycle": "Regular submissions",
+      "topics": [
+        "photonics"
+      ],
+      "website": "https://advanced.onlinelibrary.wiley.com/journal/16163028",
+      "submission_mode": "rolling",
+      "format": [],
+      "format_source": "https://advanced.onlinelibrary.wiley.com/hub/journal/16163028/author-guidelines",
+      "note": "",
+      "fit": "Materials-enabled photonic devices, active functional materials and integrated computing platforms.",
+      "verified_on": "2026-11-30",
+      "paper_ids": [
+        "nbobr2-ferroelectric-photonic-reservoir"
+      ],
+      "target_group": "specialist",
+      "target_topic": "materials",
+      "journal_id": null,
+      "article_format": {
+        "label": "Research Article (unsolicited)",
+        "source": "https://advanced.onlinelibrary.wiley.com/hub/journal/16163028/author-guidelines"
+      },
+      "deadlines": [],
+      "links": [
+        {
+          "label": "Journal / latest articles",
+          "url": "https://advanced.onlinelibrary.wiley.com/journal/16163028"
+        },
+        {
+          "label": "Author information",
+          "url": "https://advanced.onlinelibrary.wiley.com/hub/journal/16163028/author-guidelines"
         }
       ],
       "recurrence": null,
@@ -5976,6 +6022,48 @@
         "system-control"
       ],
       "verified_on": "2026-11-29"
+    },
+    {
+      "id": "nbobr2-ferroelectric-photonic-reservoir",
+      "title": "Multi‐Node Reservoir Computing With a 2D Ferroelectric‐Integrated Photonic Chip",
+      "journal_id": "advanced-functional-materials",
+      "year": 2026,
+      "published_on": "2026-11-27",
+      "url": "https://doi.org/10.1002/adfm.79862",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79862",
+      "topic": "NbOBr2-integrated SiN microring provides nonlinear fading-memory reservoir nodes across multiple wavelengths; spoken-digit and time-series benchmarks",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "zeng-inas-inp-microdisk-laser",
+      "title": "Room-temperature continuous-wave mid-infrared microdisk laser on InP enabled by InAs quantum dots",
+      "journal_id": "nature-communications",
+      "year": 2026,
+      "published_on": "2026-11-27",
+      "url": "https://doi.org/10.1038/s41467-026-79654-8",
+      "source": "https://www.nature.com/articles/s41467-026-79654-8",
+      "topic": "InAs/InP quantum-dot microdisk demonstrates room-temperature continuous-wave lasing at 2.064 µm; accepted early publication, with Si-platform integration prospective",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "zhang-sisin-dual-polarization-switch",
+      "title": "High-power-tolerant Si/SiN unified-drive dual-polarization optical switch",
+      "journal_id": "optics-express",
+      "year": 2026,
+      "published_on": "2026-11-24",
+      "url": "https://doi.org/10.1364/oe.618679",
+      "source": "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-24-46598",
+      "topic": "Si/SiN composite thermo-optic phase shifter enables measured TE/TM switching with common drive settings and polarization-dependent high-power tolerance",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-11-30"
     }
   ]
 }
