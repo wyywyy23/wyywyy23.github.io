@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-01",
   "entries": [
     {
       "id": "ofc-2027",
@@ -1402,7 +1402,8 @@
         "yang-rf-pilot-thz-linewidth-tolerance",
         "itoh-broadband-coherent-receiver-cmrr",
         "wu-reliability-stokes-jones-tracking",
-        "zhang-sisin-dual-polarization-switch"
+        "zhang-sisin-dual-polarization-switch",
+        "dankers-thermal-point-source-reconstruction"
       ],
       "target_group": "core",
       "target_topic": null,
@@ -1558,7 +1559,9 @@
       "note": "",
       "fit": "Integrated photonics, optical interconnects, photonic computing and devices; select the matching topical call.",
       "verified_on": "2026-09-25",
-      "paper_ids": [],
+      "paper_ids": [
+        "li-llm4chip-pcsel-workflow"
+      ],
       "target_group": "core",
       "target_topic": null,
       "journal_id": null,
@@ -6064,6 +6067,36 @@
         "photonics"
       ],
       "verified_on": "2026-11-30"
+    },
+    {
+      "id": "li-llm4chip-pcsel-workflow",
+      "title": "LLM4Chip-R1: LLM-Guided Construction of Inverse-Design Workflows for PCSEL Optimization",
+      "journal_id": "jstqe",
+      "year": 2026,
+      "published_on": "2026-11-17",
+      "url": "https://doi.org/10.1109/JSTQE.2026.3754391",
+      "source": "https://ieeexplore.ieee.org/abstract/document/11802856",
+      "topic": "Human-supervised LLM construction and debugging of photonic inverse-design workflows, evaluated on executable PCSEL simulation and optimization pipelines",
+      "topics": [
+        "photonics",
+        "design-automation"
+      ],
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "dankers-thermal-point-source-reconstruction",
+      "title": "Thermal point-source reconstruction for integrated photonics: crosstalk limits and thermorefractive-noise correlations",
+      "journal_id": "optics-express",
+      "year": 2026,
+      "published_on": "2026-11-30",
+      "url": "https://doi.org/10.1364/oe.619046",
+      "source": "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-25-47080",
+      "topic": "Stationary heat-conduction reciprocity and Abel/Fourier reconstruction infer point-source thermal responses from line-source measurements for PIC crosstalk and thermorefractive-noise analysis",
+      "topics": [
+        "photonics",
+        "modeling-simulation"
+      ],
+      "verified_on": "2026-12-01"
     }
   ]
 }
