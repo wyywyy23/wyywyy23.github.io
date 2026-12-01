@@ -3827,26 +3827,27 @@
       "eligibility": null
     },
     {
-      "id": "sc-2026",
-      "title": "SC 2026",
+      "id": "sc-2027",
+      "title": "SC 2027",
       "short_name": "SC",
       "kind": "conference",
       "category": "hpc",
       "track": "regular",
-      "cycle": "2026",
+      "cycle": "2027",
       "topics": [
         "integrated-circuits"
       ],
-      "website": "https://sc26.supercomputing.org/",
+      "website": "https://sc27.supercomputing.org/",
       "submission_mode": "fixed",
       "format": [
-        "2026: 10 two-column IEEE pages excluding references; double-anonymous.",
-        "Paper checklist and Artifact Description required; AD due April 28, 2026."
+        "10 two-column U.S. letter pages excluding bibliography, using the ACM proceedings template (LaTeX sigconf); double-anonymous paper review.",
+        "Artifact Description (AD), or an explanation of why no artifact description is provided, is mandatory; AD/AE appendices do not count against the 10 pages.",
+        "Artifact Evaluation (AE) appendix is optional."
       ],
-      "format_source": "https://sc26.supercomputing.org/program/papers/",
-      "note": "SC27 CFP and meeting details are not verified; do not reuse SC26 format as a confirmed next-cycle rule.",
-      "fit": "HPC architectures and networks, heterogeneous systems and large-scale interconnects. Optical I/O work needs a substantive HPC systems contribution.",
-      "verified_on": "2026-10-14",
+      "format_source": "https://sc27.supercomputing.org/program/papers/",
+      "note": "Submissions open February 25, 2027. Abstract registration is mandatory before the April 1 full-paper deadline; mandatory AD follows April 28. All deadlines are 23:59 Anywhere on Earth. Final accepted-paper and artifact-freeze dates are not new-submission deadlines.",
+      "fit": "Architecture & Networks explicitly includes interconnect topology, switches, optical network architecture and hardware/software co-design. Photonic I/O work needs a substantive HPC architecture or systems contribution; Post-Moore & Quantum Computing is another contribution-dependent route.",
+      "verified_on": "2026-12-01",
       "paper_ids": [],
       "target_group": null,
       "target_topic": null,
@@ -3855,37 +3856,52 @@
       "deadlines": [
         {
           "label": "Abstract registration",
-          "date": "2026-04-01",
-          "at": "2026-04-01T23:59:00-12:00",
+          "date": "2027-03-25",
+          "at": "2027-03-25T23:59:00-12:00",
           "timezone": "Etc/GMT+12",
-          "source": "https://sc26.supercomputing.org/program/papers/"
+          "source": "https://sc27.supercomputing.org/all-dates-deadlines/"
         },
         {
           "label": "Full paper",
-          "date": "2026-04-08",
-          "at": "2026-04-08T23:59:00-12:00",
+          "date": "2027-04-01",
+          "at": "2027-04-01T23:59:00-12:00",
           "timezone": "Etc/GMT+12",
-          "source": "https://sc26.supercomputing.org/program/papers/"
+          "source": "https://sc27.supercomputing.org/all-dates-deadlines/"
+        },
+        {
+          "label": "Mandatory Artifact Description appendix",
+          "date": "2027-04-28",
+          "at": "2027-04-28T23:59:00-12:00",
+          "timezone": "Etc/GMT+12",
+          "source": "https://sc27.supercomputing.org/all-dates-deadlines/"
         }
       ],
       "links": [
         {
-          "label": "CFP / dates",
-          "url": "https://sc26.supercomputing.org/program/papers/"
+          "label": "Technical papers / format",
+          "url": "https://sc27.supercomputing.org/program/papers/"
+        },
+        {
+          "label": "Official dates and AoE cutoff",
+          "url": "https://sc27.supercomputing.org/all-dates-deadlines/"
+        },
+        {
+          "label": "Meeting / venue",
+          "url": "https://sc27.supercomputing.org/"
         }
       ],
       "recurrence": {
         "frequency": "annual",
-        "basis_date": "2026-04-01",
-        "basis_url": "https://sc26.supercomputing.org/program/papers/",
-        "basis_cycle": 2026
+        "basis_date": "2027-03-25",
+        "basis_url": "https://sc27.supercomputing.org/program/papers/",
+        "basis_cycle": 2027
       },
       "event": {
-        "start": "2026-11-15",
-        "end": "2026-11-20",
-        "city": "Chicago, Illinois, USA",
-        "venue": "McCormick Place",
-        "source": "https://sc26.supercomputing.org/all-dates-deadlines/"
+        "start": "2027-11-14",
+        "end": "2027-11-19",
+        "city": "Denver, Colorado, USA",
+        "venue": "Colorado Convention Center",
+        "source": "https://sc27.supercomputing.org/"
       },
       "announced_next": null,
       "eligibility": null
