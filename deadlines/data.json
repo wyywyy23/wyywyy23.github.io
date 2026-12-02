@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-02",
   "entries": [
     {
       "id": "ofc-2027",
@@ -1403,7 +1403,8 @@
         "itoh-broadband-coherent-receiver-cmrr",
         "wu-reliability-stokes-jones-tracking",
         "zhang-sisin-dual-polarization-switch",
-        "dankers-thermal-point-source-reconstruction"
+        "dankers-thermal-point-source-reconstruction",
+        "demiralp-cross-material-photonic-crystal-scaling"
       ],
       "target_group": "core",
       "target_topic": null,
@@ -6113,6 +6114,22 @@
         "modeling-simulation"
       ],
       "verified_on": "2026-12-01"
+    },
+    {
+      "id": "demiralp-cross-material-photonic-crystal-scaling",
+      "title": "Universal scaling approach for transferring optomechanical and one-dimensional photonic crystal designs across material platforms",
+      "journal_id": "optics-express",
+      "year": 2026,
+      "published_on": "2026-12-01",
+      "url": "https://doi.org/10.1364/oe.613305",
+      "source": "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-25-47219",
+      "topic": "Cross-material scaling relationships predict cavity wavelengths and transfer optomechanical and one-dimensional photonic-crystal designs between material platforms",
+      "topics": [
+        "photonics",
+        "design-automation",
+        "modeling-simulation"
+      ],
+      "verified_on": "2026-12-02"
     }
   ]
 }
