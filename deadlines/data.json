@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-03",
   "entries": [
     {
       "id": "ofc-2027",
@@ -401,13 +401,13 @@
       "eligibility": null
     },
     {
-      "id": "nusod-2026",
-      "title": "NUSOD 2026",
+      "id": "nusod-2027",
+      "title": "NUSOD 2027",
       "short_name": "NUSOD",
       "kind": "conference",
       "category": "core",
       "track": "regular",
-      "cycle": "2026",
+      "cycle": "2027",
       "topics": [
         "photonics"
       ],
@@ -416,10 +416,10 @@
       "format": [
         "2-page abstract using the IEEE template."
       ],
-      "format_source": "https://www.nusod.net/cork-2026/call-for-papers-cork-2026/",
-      "note": "Original CFP: March 13; organizer announced a final extension to March 27. The 2027 meeting moves to September; the March forecast may shift.",
-      "fit": "Numerical simulation, compact models, inverse design and optoelectronic devices.",
-      "verified_on": "2026-09-25",
+      "format_source": "https://www.nusod.net/rome-2027/call-for-papers-rome-2027/",
+      "note": "Official 2027 deadline replaces the previous March estimate. Abstract submissions open February–March 2027; no exact opening day, cutoff time or timezone is specified. Student presentation/poster awards are distinct from general submission eligibility.",
+      "fit": "Original research on numerical modeling and simulation of optoelectronic devices, materials, integrated photonic circuits and quantum photonics; method and software development explicitly in scope.",
+      "verified_on": "2026-12-03",
       "paper_ids": [],
       "target_group": null,
       "target_topic": null,
@@ -427,47 +427,37 @@
       "article_format": null,
       "deadlines": [
         {
-          "label": "2-page abstract (final extension)",
-          "date": "2026-03-27",
+          "label": "2-page abstract",
+          "date": "2027-04-16",
           "at": null,
           "timezone": null,
-          "source": "https://www.linkedin.com/posts/paolo-bardella-099a81_nusod-photonics-optoelectronics-activity-7437867899177926660-2WF9"
+          "source": "https://www.nusod.net/rome-2027/call-for-papers-rome-2027/"
         }
       ],
       "links": [
         {
-          "label": "CFP / dates",
-          "url": "https://www.linkedin.com/posts/paolo-bardella-099a81_nusod-photonics-optoelectronics-activity-7437867899177926660-2WF9"
+          "label": "CFP / format / student awards",
+          "url": "https://www.nusod.net/rome-2027/call-for-papers-rome-2027/"
         },
         {
-          "label": "Format",
-          "url": "https://www.nusod.net/cork-2026/call-for-papers-cork-2026/"
+          "label": "Official timeline / meeting",
+          "url": "https://www.nusod.net/"
         }
       ],
       "recurrence": {
         "frequency": "annual",
-        "basis_date": "2026-03-27",
-        "basis_url": "https://www.linkedin.com/posts/paolo-bardella-099a81_nusod-photonics-optoelectronics-activity-7437867899177926660-2WF9",
-        "basis_cycle": 2026
+        "basis_date": "2027-04-16",
+        "basis_url": "https://www.nusod.net/rome-2027/call-for-papers-rome-2027/",
+        "basis_cycle": 2027
       },
       "event": {
-        "start": "2026-07-20",
-        "end": "2026-07-24",
-        "city": "Cork, Ireland",
-        "venue": "University College Cork",
-        "source": "https://www.nusod.net/cork-2026/call-for-papers-cork-2026/"
+        "start": "2027-09-20",
+        "end": "2027-09-24",
+        "city": "Rome, Italy",
+        "venue": "Venue to be announced",
+        "source": "https://www.nusod.net/"
       },
-      "announced_next": {
-        "cycle": "2027",
-        "source": "https://www.nusod.net/",
-        "event": {
-          "start": "2027-09-20",
-          "end": "2027-09-24",
-          "city": "Rome, Italy",
-          "venue": "Venue to be announced",
-          "source": "https://www.nusod.net/"
-        }
-      },
+      "announced_next": null,
       "eligibility": null
     },
     {
@@ -1404,7 +1394,8 @@
         "wu-reliability-stokes-jones-tracking",
         "zhang-sisin-dual-polarization-switch",
         "dankers-thermal-point-source-reconstruction",
-        "demiralp-cross-material-photonic-crystal-scaling"
+        "demiralp-cross-material-photonic-crystal-scaling",
+        "zhou-850nm-vcsel-carrier-transport"
       ],
       "target_group": "core",
       "target_topic": null,
@@ -1703,7 +1694,9 @@
         "liu-agf-folded-thermo-optic-phase-shifter",
         "zhang-euler-ln-microresonator",
         "billiet-transfer-printed-icl",
-        "luo-polarization-insensitive-sin-cwdm"
+        "luo-polarization-insensitive-sin-cwdm",
+        "wang-fully-etched-siln-grating-coupler",
+        "du-adaptive-microwave-photonic-cancellation"
       ],
       "target_group": "letters",
       "target_topic": null,
@@ -2072,7 +2065,8 @@
         "hu-mxene-derived-tio2-polarizers",
         "bu-qd-comb-dwdm-thermal-lock",
         "yuan-au-gaas-bidirectional-transceiver",
-        "zhao-spatial-entanglement-tomography"
+        "zhao-spatial-entanglement-tomography",
+        "wang-width-reshaped-photonic-crystal-ring"
       ],
       "target_group": "devices",
       "target_topic": null,
@@ -2233,7 +2227,8 @@
         "zheng-qkd",
         "meng-nanomembranes",
         "moille-self-aligned-microcomb",
-        "perovskite-active-polaritonic-circuits"
+        "perovskite-active-polaritonic-circuits",
+        "thiel-wafer-scale-iii-v-sin-quantum-platform"
       ],
       "target_group": "reach",
       "target_topic": null,
@@ -6130,6 +6125,80 @@
         "modeling-simulation"
       ],
       "verified_on": "2026-12-02"
+    },
+    {
+      "id": "thiel-wafer-scale-iii-v-sin-quantum-platform",
+      "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
+      "journal_id": "nature",
+      "year": 2026,
+      "published_on": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11355-0",
+      "source": "https://www.nature.com/articles/s41586-026-11355-0",
+      "topic": "Wafer-scale direct-bonded III–V and low-loss foundry SiN components demonstrate entangled-photon generation, nonlinear conversion, lasers and balanced detection; individual components, not a complete integrated quantum processor",
+      "topics": [
+        "photonics",
+        "quantum"
+      ],
+      "verified_on": "2026-12-03"
+    },
+    {
+      "id": "zhou-850nm-vcsel-carrier-transport",
+      "title": "34.68 GHz 850 nm VCSEL with optimized carrier transport and thermal escape for 100 Gbit/s PAM-4 transmission",
+      "journal_id": "optics-express",
+      "year": 2026,
+      "published_on": "2026-11-30",
+      "url": "https://doi.org/10.1364/oe.620306",
+      "source": "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-25-47119",
+      "topic": "Fabricated 850 nm VCSEL combines carrier-transport and thermal-escape engineering for measured 34.68 GHz modulation bandwidth and 100 Gbit/s PAM-4 transmission",
+      "topics": [
+        "photonics",
+        "optical-communications"
+      ],
+      "verified_on": "2026-12-03"
+    },
+    {
+      "id": "wang-width-reshaped-photonic-crystal-ring",
+      "title": "Multiple‐Selective Mode Splitting via Width‐Reshaped Single‐Period Photonic Crystal Ring",
+      "journal_id": "laser-photonics-reviews",
+      "year": 2026,
+      "published_on": "2026-11-26",
+      "url": "https://doi.org/10.1002/lpor.72281",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/lpor.72281",
+      "topic": "Measured TFLN photonic-crystal ring uses width reshaping at a fixed modulation period for selective splitting of multiple resonances over a 10 nm engineered bandwidth",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-12-03"
+    },
+    {
+      "id": "wang-fully-etched-siln-grating-coupler",
+      "title": "High-Efficiency Silicon-Lithium Niobate Grating Coupler enabled by Fully-Etched Subwavelength Structures",
+      "journal_id": "optics-letters",
+      "year": 2026,
+      "published_on": "2026-11-25",
+      "url": "https://doi.org/10.1364/ol.621809",
+      "source": "https://opg.optica.org/ol/upcoming.cfm",
+      "topic": "Single-step silicon etching and subwavelength coupling engineering enable measured Si–LN fiber grating couplers in two crystal directions; formal journal Early Posting",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-12-03"
+    },
+    {
+      "id": "du-adaptive-microwave-photonic-cancellation",
+      "title": "Fast-converging adaptive microwave photonic self-interference cancellation with amplitude-phase mismatch measurement-assisted simplex algorithm",
+      "journal_id": "optics-letters",
+      "year": 2026,
+      "published_on": "2026-12-02",
+      "url": "https://doi.org/10.1364/ol.620941",
+      "source": "https://opg.optica.org/ol/upcoming.cfm",
+      "topic": "Measured amplitude/phase mismatch gives coarse correction before simplex fine tuning for microwave-photonic self-interference cancellation; laboratory link control, no chip integration established",
+      "topics": [
+        "photonics",
+        "optical-communications",
+        "system-control"
+      ],
+      "verified_on": "2026-12-03"
     }
   ]
 }
