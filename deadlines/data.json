@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-03",
+  "updated_on": "2026-12-04",
   "entries": [
     {
       "id": "ofc-2027",
@@ -419,7 +419,7 @@
       "format_source": "https://www.nusod.net/rome-2027/call-for-papers-rome-2027/",
       "note": "Official 2027 deadline replaces the previous March estimate. Abstract submissions open February–March 2027; no exact opening day, cutoff time or timezone is specified. Student presentation/poster awards are distinct from general submission eligibility.",
       "fit": "Original research on numerical modeling and simulation of optoelectronic devices, materials, integrated photonic circuits and quantum photonics; method and software development explicitly in scope.",
-      "verified_on": "2026-12-03",
+      "verified_on": "2026-12-04",
       "paper_ids": [],
       "target_group": null,
       "target_topic": null,
@@ -442,6 +442,10 @@
         {
           "label": "Official timeline / meeting",
           "url": "https://www.nusod.net/"
+        },
+        {
+          "label": "Meeting venue",
+          "url": "https://www.nusod.net/rome-2027/venue-rome-2027"
         }
       ],
       "recurrence": {
@@ -454,8 +458,8 @@
         "start": "2027-09-20",
         "end": "2027-09-24",
         "city": "Rome, Italy",
-        "venue": "Venue to be announced",
-        "source": "https://www.nusod.net/"
+        "venue": "Auditorium Loyola, Roma Eventi – Fontana di Trevi Congress Centre",
+        "source": "https://www.nusod.net/rome-2027/venue-rome-2027"
       },
       "announced_next": null,
       "eligibility": null
@@ -1696,7 +1700,8 @@
         "billiet-transfer-printed-icl",
         "luo-polarization-insensitive-sin-cwdm",
         "wang-fully-etched-siln-grating-coupler",
-        "du-adaptive-microwave-photonic-cancellation"
+        "du-adaptive-microwave-photonic-cancellation",
+        "bollati-robust-nonperiodic-bloch-sensor"
       ],
       "target_group": "letters",
       "target_topic": null,
@@ -3039,7 +3044,8 @@
         "namdar-tfln-nongaussian-design",
         "boras-vazquez-time-encoded-qpnn",
         "chen-quantumness-entanglement-monitoring",
-        "song-calibrated-qkd-dispersion-compensator"
+        "song-calibrated-qkd-dispersion-compensator",
+        "barcons-planas-heralded-photon-delay-feedforward"
       ],
       "target_group": "specialist",
       "target_topic": "quantum",
@@ -6199,6 +6205,37 @@
         "system-control"
       ],
       "verified_on": "2026-12-03"
+    },
+    {
+      "id": "bollati-robust-nonperiodic-bloch-sensor",
+      "title": "Robust inverse design of non-periodic Bloch surface wave sensors",
+      "journal_id": "optics-letters",
+      "year": 2026,
+      "published_on": "2026-12-03",
+      "url": "https://doi.org/10.1364/ol.614590",
+      "source": "https://opg.optica.org/ol/upcoming.cfm",
+      "topic": "Multi-objective genetic inverse design trades refractometric sensitivity against fabrication-induced multilayer thickness errors; non-periodic Bloch-surface-wave sensor study, with fabrication validation not established",
+      "topics": [
+        "photonics",
+        "design-automation"
+      ],
+      "verified_on": "2026-12-04"
+    },
+    {
+      "id": "barcons-planas-heralded-photon-delay-feedforward",
+      "title": "Hybrid free-space–fiber delay line for scalable heralded single-photon generation via feed-forward switching",
+      "journal_id": "optica-quantum",
+      "year": 2026,
+      "published_on": "2026-12-03",
+      "url": "https://doi.org/10.1364/opticaq.609201",
+      "source": "https://opg.optica.org/opticaq/abstract.cfm?uri=opticaq-4-6-557",
+      "topic": "Free-space–fiber hybrid delay line and feed-forward switching synchronize heralded telecom photons across 20 time bins; sixfold synchronized-rate enhancement in a laboratory experiment, no chip integration demonstrated",
+      "topics": [
+        "photonics",
+        "quantum",
+        "system-control"
+      ],
+      "verified_on": "2026-12-04"
     }
   ]
 }
