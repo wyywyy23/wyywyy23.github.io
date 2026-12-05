@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-05",
   "entries": [
     {
       "id": "ofc-2027",
@@ -1399,7 +1399,8 @@
         "zhang-sisin-dual-polarization-switch",
         "dankers-thermal-point-source-reconstruction",
         "demiralp-cross-material-photonic-crystal-scaling",
-        "zhou-850nm-vcsel-carrier-transport"
+        "zhou-850nm-vcsel-carrier-transport",
+        "adya-single-junction-nonvolatile-ring"
       ],
       "target_group": "core",
       "target_topic": null,
@@ -1795,7 +1796,9 @@
       "note": "",
       "fit": "A concise device-physics result: modulators, detectors, heterogeneous integration or new optical materials.",
       "verified_on": "2026-09-25",
-      "paper_ids": [],
+      "paper_ids": [
+        "shafi-fiber-inline-single-photon-qrng"
+      ],
       "target_group": "letters",
       "target_topic": null,
       "journal_id": null,
@@ -1881,7 +1884,8 @@
       "fit": "Nanoscale photonic materials and devices with a clear nanoscale advance.",
       "verified_on": "2026-09-25",
       "paper_ids": [
-        "barya-tfln-microsecond-memory"
+        "barya-tfln-microsecond-memory",
+        "li-bulk-lithium-niobate-sic-platform"
       ],
       "target_group": "letters",
       "target_topic": null,
@@ -6236,6 +6240,50 @@
         "system-control"
       ],
       "verified_on": "2026-12-04"
+    },
+    {
+      "id": "adya-single-junction-nonvolatile-ring",
+      "title": "High-speed single-junction silicon micro-ring modulator with embedded non-volatile trimming",
+      "journal_id": "optics-express",
+      "year": 2026,
+      "published_on": "2026-12-02",
+      "url": "https://doi.org/10.1364/oe.614776",
+      "source": "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-25-47495",
+      "topic": "Shared PN junction programs phase-change resonance trimming under forward bias and provides depletion-mode modulation under reverse bias; non-volatile multilevel trimming and 25 Gb/s modulation demonstrated",
+      "topics": [
+        "photonics",
+        "system-control"
+      ],
+      "verified_on": "2026-12-05"
+    },
+    {
+      "id": "li-bulk-lithium-niobate-sic-platform",
+      "title": "High-Performance Integrated Photonics Directly on Bulk Lithium Niobate",
+      "journal_id": "nano-letters",
+      "year": 2026,
+      "published_on": "2026-12-01",
+      "url": "https://doi.org/10.1021/acs.nanolett.6c04537",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04537",
+      "topic": "Amorphous silicon carbide on unetched bulk lithium niobate enables nanophotonic confinement and electro-optic devices without lithium-niobate thin-film preparation or etching",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-12-05"
+    },
+    {
+      "id": "shafi-fiber-inline-single-photon-qrng",
+      "title": "Quantum random number generation using fiber in-line single photons",
+      "journal_id": "applied-physics-letters",
+      "year": 2026,
+      "published_on": "2026-12-01",
+      "url": "https://doi.org/10.1063/5.0350700",
+      "source": "https://pubs.aip.org/aip/apl/article/129/22/224003/3409476",
+      "topic": "Quantum-dot single photons couple into counter-propagating nanofiber modes for random-bit generation; fiber-platform experiment, no PIC integration demonstrated",
+      "topics": [
+        "photonics",
+        "quantum"
+      ],
+      "verified_on": "2026-12-05"
     }
   ]
 }
