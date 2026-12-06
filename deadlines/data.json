@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-05",
+  "updated_on": "2026-12-06",
   "entries": [
     {
       "id": "ofc-2027",
@@ -1400,7 +1400,8 @@
         "dankers-thermal-point-source-reconstruction",
         "demiralp-cross-material-photonic-crystal-scaling",
         "zhou-850nm-vcsel-carrier-transport",
-        "adya-single-junction-nonvolatile-ring"
+        "adya-single-junction-nonvolatile-ring",
+        "foroutan-barenji-freeform-to-bpm"
       ],
       "target_group": "core",
       "target_topic": null,
@@ -1925,7 +1926,9 @@
       "note": "",
       "fit": "Photonic science and engineering, including PICs and integrated systems.",
       "verified_on": "2026-09-25",
-      "paper_ids": [],
+      "paper_ids": [
+        "matsuda-nin-high-q-cavity-heaters"
+      ],
       "target_group": "devices",
       "target_topic": null,
       "journal_id": null,
@@ -1970,7 +1973,8 @@
         "wang-tfln-timebin-memory",
         "song-flg-nonvolatile-pcm-programming",
         "westhues-post-cmos-waveguide-spad",
-        "shang-inverse-designed-photonic-interfaces"
+        "shang-inverse-designed-photonic-interfaces",
+        "parhizkar-graphene-mid-ir-detector"
       ],
       "target_group": "devices",
       "target_topic": null,
@@ -3049,7 +3053,8 @@
         "boras-vazquez-time-encoded-qpnn",
         "chen-quantumness-entanglement-monitoring",
         "song-calibrated-qkd-dispersion-compensator",
-        "barcons-planas-heralded-photon-delay-feedforward"
+        "barcons-planas-heralded-photon-delay-feedforward",
+        "reichert-resource-optimal-gaussian-mode-estimation"
       ],
       "target_group": "specialist",
       "target_topic": "quantum",
@@ -6284,6 +6289,64 @@
         "quantum"
       ],
       "verified_on": "2026-12-05"
+    },
+    {
+      "id": "foroutan-barenji-freeform-to-bpm",
+      "title": "Efficient modeling of 3D-printed freeform waveguides with a transformation optics-based beam propagation method",
+      "journal_id": "optics-express",
+      "year": 2026,
+      "published_on": "2026-12-03",
+      "url": "https://doi.org/10.1364/oe.610722",
+      "source": "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-25-47567",
+      "topic": "Transformation optics maps curved photonic wire bonds to straight anisotropic waveguides for full-vectorial beam propagation; numerical transmission benchmarks against FDTD",
+      "topics": [
+        "photonics",
+        "modeling-simulation"
+      ],
+      "verified_on": "2026-12-06"
+    },
+    {
+      "id": "matsuda-nin-high-q-cavity-heaters",
+      "title": "Photonic crystal nanocavity systems with integrated n–i–n microheaters for efficient resonance-wavelength tuning of individual cavities with high quality factors",
+      "journal_id": "apl-photonics",
+      "year": 2026,
+      "published_on": "2026-12-03",
+      "url": "https://doi.org/10.1063/5.0350741",
+      "source": "https://pubs.aip.org/aip/app/article/11/12/121302/3409632",
+      "topic": "Suspended silicon photonic-crystal cavity with an in-plane n–i–n heater demonstrates 1.2 nm/mW tuning while retaining Q above 2.5 million; reduced neighboring-cavity thermal response",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-12-06"
+    },
+    {
+      "id": "parhizkar-graphene-mid-ir-detector",
+      "title": "Waveguide-Integrated Bias-Free Graphene Mid-IR Photodetector and Its Use for On-Chip Carbon Dioxide Gas Sensing",
+      "journal_id": "acs-photonics",
+      "year": 2026,
+      "published_on": "2026-12-03",
+      "url": "https://doi.org/10.1021/acsphotonics.6c02076",
+      "source": "https://pubs.acs.org/doi/10.1021/acsphotonics.6c02076",
+      "topic": "Split-gate graphene photothermoelectric detector integrated with suspended silicon waveguides at 4.2 µm; room-temperature on-chip CO2 sensing, with an estimated 970 ppm detection limit",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-12-06"
+    },
+    {
+      "id": "reichert-resource-optimal-gaussian-mode-estimation",
+      "title": "Resource-optimal quantum mode parameter estimation with multimode Gaussian states",
+      "journal_id": "optica-quantum",
+      "year": 2026,
+      "published_on": "2026-12-04",
+      "url": "https://doi.org/10.1364/opticaq.605648",
+      "source": "https://opg.optica.org/opticaq/abstract.cfm?uri=opticaq-4-6-562",
+      "topic": "Theoretical resource-constrained quantum Fisher-information bounds identify optimal multimode Gaussian probes and homodyne measurements for optical mode-parameter sensing; no integrated experiment demonstrated",
+      "topics": [
+        "photonics",
+        "quantum"
+      ],
+      "verified_on": "2026-12-06"
     }
   ]
 }
