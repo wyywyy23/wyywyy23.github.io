@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-07",
   "entries": [
     {
       "id": "ofc-2027",
@@ -1401,7 +1401,8 @@
         "demiralp-cross-material-photonic-crystal-scaling",
         "zhou-850nm-vcsel-carrier-transport",
         "adya-single-junction-nonvolatile-ring",
-        "foroutan-barenji-freeform-to-bpm"
+        "foroutan-barenji-freeform-to-bpm",
+        "olszewski-two-tone-converter-tomography"
       ],
       "target_group": "core",
       "target_topic": null,
@@ -1798,7 +1799,8 @@
       "fit": "A concise device-physics result: modulators, detectors, heterogeneous integration or new optical materials.",
       "verified_on": "2026-09-25",
       "paper_ids": [
-        "shafi-fiber-inline-single-photon-qrng"
+        "shafi-fiber-inline-single-photon-qrng",
+        "nanowire-qd-plug-play-fiber-sources"
       ],
       "target_group": "letters",
       "target_topic": null,
@@ -6347,6 +6349,37 @@
         "quantum"
       ],
       "verified_on": "2026-12-06"
+    },
+    {
+      "id": "olszewski-two-tone-converter-tomography",
+      "title": "Two-tone tomography: phase sensitive characterization of a coherent frequency conversion device by spectral interferometry",
+      "journal_id": "optics-express",
+      "year": 2026,
+      "published_on": "2026-12-04",
+      "url": "https://doi.org/10.1364/oe.597261",
+      "source": "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-25-47798",
+      "topic": "Bichromatic probes and spectral interference reconstruct a quantum frequency converter transfer function up to an output-frequency-dependent phase; proof of concept in photonic-crystal fiber",
+      "topics": [
+        "photonics",
+        "quantum",
+        "modeling-simulation"
+      ],
+      "verified_on": "2026-12-07"
+    },
+    {
+      "id": "nanowire-qd-plug-play-fiber-sources",
+      "title": "Plug-and-play single photon sources using chip-integrated nanowire quantum dots",
+      "journal_id": "applied-physics-letters",
+      "year": 2026,
+      "published_on": "2026-08-26",
+      "url": "https://doi.org/10.1063/5.0348784",
+      "source": "https://pubs.aip.org/aip/apl/article/129/8/084005/3403127",
+      "topic": "Nanowire quantum dots couple evanescently to silicon-based photonic circuits with fixed fiber arrays; plug-and-play single-photon collection survives repeated cooldowns and extended operation",
+      "topics": [
+        "photonics",
+        "quantum"
+      ],
+      "verified_on": "2026-12-07"
     }
   ]
 }
