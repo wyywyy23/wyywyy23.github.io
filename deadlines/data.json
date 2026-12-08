@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-08",
   "entries": [
     {
       "id": "ofc-2027",
@@ -1844,7 +1844,8 @@
       "fit": "Concise, significant physics results; not an engineering-only performance report.",
       "verified_on": "2026-09-25",
       "paper_ids": [
-        "liu-waveguide-cavity-quantum-memory"
+        "liu-waveguide-cavity-quantum-memory",
+        "zheng-on-chip-rainbow-localization"
       ],
       "target_group": "letters",
       "target_topic": null,
@@ -3103,7 +3104,8 @@
       "verified_on": "2026-11-06",
       "paper_ids": [
         "lima-pic-contextuality",
-        "mengler-locked-quantum-pair-source"
+        "mengler-locked-quantum-pair-source",
+        "macarone-palmieri-noisy-quantum-transformer"
       ],
       "target_group": "specialist",
       "target_topic": "quantum",
@@ -3147,7 +3149,8 @@
       "fit": "Materials-led advances enabling photonic devices and integration.",
       "verified_on": "2026-09-25",
       "paper_ids": [
-        "hazra-knbo3-silicon"
+        "hazra-knbo3-silicon",
+        "memon-gate-driven-optical-interconnects"
       ],
       "target_group": "specialist",
       "target_topic": "materials",
@@ -6380,6 +6383,51 @@
         "quantum"
       ],
       "verified_on": "2026-12-07"
+    },
+    {
+      "id": "memon-gate-driven-optical-interconnects",
+      "title": "Monolithically Integrated Gate-Driven Macro- and Micro-Diodes for On-Chip and Free Space Optical Interconnects",
+      "journal_id": "advanced-materials",
+      "year": 2026,
+      "published_on": "2026-11-30",
+      "url": "https://doi.org/10.1002/adma.75870",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75870",
+      "topic": "Gate-driven emitters and detectors integrate with ridge waveguides for an experimentally demonstrated 850 Mbps on-chip link and clock-synchronized link reconfiguration",
+      "topics": [
+        "photonics",
+        "system-control"
+      ],
+      "verified_on": "2026-12-08"
+    },
+    {
+      "id": "macarone-palmieri-noisy-quantum-transformer",
+      "title": "Improving generation of noisy multipartite entanglement with a nonlinearly parametrized quantum transformer",
+      "journal_id": "physical-review-a",
+      "year": 2026,
+      "published_on": "2026-12-04",
+      "url": "https://doi.org/10.1103/s746-92nr",
+      "source": "https://journals.aps.org/pra/abstract/10.1103/s746-92nr",
+      "topic": "Numerical optimization of multipartite entanglement using nonlinear input parametrization and simulated noisy photonic quantum memristors; no integrated-device experiment",
+      "topics": [
+        "photonics",
+        "quantum",
+        "design-automation"
+      ],
+      "verified_on": "2026-12-08"
+    },
+    {
+      "id": "zheng-on-chip-rainbow-localization",
+      "title": "On-Chip Rainbow Localization from Synthetic Photonic Gauge Fields",
+      "journal_id": "prl",
+      "year": 2026,
+      "published_on": "2026-12-04",
+      "url": "https://doi.org/10.1103/qcwv-xlg7",
+      "source": "https://journals.aps.org/prl/abstract/10.1103/qcwv-xlg7",
+      "topic": "Mid-infrared silicon photonic-crystal experiment localizes and spatially separates frequencies through deformation-induced confinement of an isolated quasiflat band",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-12-08"
     }
   ]
 }
