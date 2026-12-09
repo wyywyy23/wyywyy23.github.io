@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-09",
   "entries": [
     {
       "id": "ofc-2027",
@@ -1402,7 +1402,8 @@
         "zhou-850nm-vcsel-carrier-transport",
         "adya-single-junction-nonvolatile-ring",
         "foroutan-barenji-freeform-to-bpm",
-        "olszewski-two-tone-converter-tomography"
+        "olszewski-two-tone-converter-tomography",
+        "afsary-microring-passive-memory"
       ],
       "target_group": "core",
       "target_topic": null,
@@ -3057,7 +3058,8 @@
         "chen-quantumness-entanglement-monitoring",
         "song-calibrated-qkd-dispersion-compensator",
         "barcons-planas-heralded-photon-delay-feedforward",
-        "reichert-resource-optimal-gaussian-mode-estimation"
+        "reichert-resource-optimal-gaussian-mode-estimation",
+        "mandil-sagnac-tf-qkd-network"
       ],
       "target_group": "specialist",
       "target_topic": "quantum",
@@ -6428,6 +6430,36 @@
         "photonics"
       ],
       "verified_on": "2026-12-08"
+    },
+    {
+      "id": "afsary-microring-passive-memory",
+      "title": "High-Q silicon microring arrays as modeled passive optical memory",
+      "journal_id": "optics-express",
+      "year": 2026,
+      "published_on": "2026-12-08",
+      "url": "https://doi.org/10.1364/oe.621912",
+      "source": "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-25-48521",
+      "topic": "Measured silicon microring parameters constrain an uncertainty-aware passive-memory model; predicted capacity depends strongly on detuning and detector sampling, not a demonstrated memory system",
+      "topics": [
+        "photonics",
+        "modeling-simulation"
+      ],
+      "verified_on": "2026-12-09"
+    },
+    {
+      "id": "mandil-sagnac-tf-qkd-network",
+      "title": "Proof-of-principle long-distance Sagnac twin-field quantum key distribution network",
+      "journal_id": "optica-quantum",
+      "year": 2026,
+      "published_on": "2026-12-08",
+      "url": "https://doi.org/10.1364/opticaq.616175",
+      "source": "https://opg.optica.org/opticaq/abstract.cfm?uri=opticaq-4-6-580",
+      "topic": "Fiber Sagnac TFQKD network demonstrates stable interference without active phase stabilization; asymptotic key-rate estimate combines measured signal-basis and simulated decoy-basis data",
+      "topics": [
+        "photonics",
+        "quantum"
+      ],
+      "verified_on": "2026-12-09"
     }
   ]
 }
