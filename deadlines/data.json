@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-10",
   "entries": [
     {
       "id": "ofc-2027",
@@ -1403,7 +1403,9 @@
         "adya-single-junction-nonvolatile-ring",
         "foroutan-barenji-freeform-to-bpm",
         "olszewski-two-tone-converter-tomography",
-        "afsary-microring-passive-memory"
+        "afsary-microring-passive-memory",
+        "wei-tfln-broadband-conversion-coupler",
+        "liu-sic-color-center-collection"
       ],
       "target_group": "core",
       "target_topic": null,
@@ -3276,7 +3278,8 @@
       "fit": "Optical materials and structures enabling novel photonic functions.",
       "verified_on": "2026-09-25",
       "paper_ids": [
-        "amoah-freeform-routing"
+        "amoah-freeform-routing",
+        "kim-patterned-wse2-quantum-emitters"
       ],
       "target_group": "specialist",
       "target_topic": "materials",
@@ -6460,6 +6463,50 @@
         "quantum"
       ],
       "verified_on": "2026-12-09"
+    },
+    {
+      "id": "kim-patterned-wse2-quantum-emitters",
+      "title": "Position-Controlled Quantum Emitters in Strained WSe2/WOx Lateral Heterostructures Defined by Seamless Phase Patterning",
+      "journal_id": "advanced-optical-materials",
+      "year": 2026,
+      "published_on": "2026-12-03",
+      "url": "https://doi.org/10.1002/adom.72131",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.72131",
+      "topic": "Lithographically patterned oxidation creates strained planar WSe2/WOx single-photon emitters at 4 K; photon antibunching demonstrated, PIC coupling not established",
+      "topics": [
+        "photonics",
+        "quantum"
+      ],
+      "verified_on": "2026-12-10"
+    },
+    {
+      "id": "wei-tfln-broadband-conversion-coupler",
+      "title": "Broadband edge coupler for highly efficient all-optical wavelength conversion in thin-film lithium niobate",
+      "journal_id": "optics-express",
+      "year": 2026,
+      "published_on": "2026-12-09",
+      "url": "https://doi.org/10.1364/oe.621585",
+      "source": "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-25-48689",
+      "topic": "Monolithic tri-layer edge couplers reduce fiber-interface losses for a thin-film PPLN waveguide; improved off-chip all-optical wavelength conversion demonstrated",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-12-10"
+    },
+    {
+      "id": "liu-sic-color-center-collection",
+      "title": "Symmetry-dependent emission and photon collection from color centers in 4H-SiC",
+      "journal_id": "optics-express",
+      "year": 2026,
+      "published_on": "2026-12-09",
+      "url": "https://doi.org/10.1364/oe.620967",
+      "source": "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-25-48773",
+      "topic": "FDTD study of an Au nanodisk near SiC color-center dipoles separates total emission from collected power; interference makes collection sensitive to lateral displacement, with no fabricated-device validation",
+      "topics": [
+        "photonics",
+        "quantum"
+      ],
+      "verified_on": "2026-12-10"
     }
   ]
 }
