@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-10",
+  "updated_on": "2026-12-11",
   "entries": [
     {
       "id": "ofc-2027",
@@ -1803,7 +1803,8 @@
       "verified_on": "2026-09-25",
       "paper_ids": [
         "shafi-fiber-inline-single-photon-qrng",
-        "nanowire-qd-plug-play-fiber-sources"
+        "nanowire-qd-plug-play-fiber-sources",
+        "jiang-microring-quantum-metrology"
       ],
       "target_group": "letters",
       "target_topic": null,
@@ -2085,7 +2086,9 @@
         "bu-qd-comb-dwdm-thermal-lock",
         "yuan-au-gaas-bidirectional-transceiver",
         "zhao-spatial-entanglement-tomography",
-        "wang-width-reshaped-photonic-crystal-ring"
+        "wang-width-reshaped-photonic-crystal-ring",
+        "wang-ltoi-hybrid-transmitter",
+        "yang-grating-qd-microring-laser"
       ],
       "target_group": "devices",
       "target_topic": null,
@@ -6507,6 +6510,49 @@
         "quantum"
       ],
       "verified_on": "2026-12-10"
+    },
+    {
+      "id": "wang-ltoi-hybrid-transmitter",
+      "title": "Monolithic 16-Channel WDM-MDM Hybrid Multiplexing Transmitter on Lithium Tantalate on Insulator",
+      "journal_id": "laser-photonics-reviews",
+      "year": 2026,
+      "published_on": "2026-12-02",
+      "url": "https://doi.org/10.1002/lpor.72292",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/lpor.72292",
+      "topic": "Monolithic LTOI wavelength/mode-multiplexing transmitter; sequential TE0/TE2 single-channel 128-Gbaud OOK/PAM4 measurements, with approximately 4-Tbps aggregate capacity projected rather than simultaneously measured",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "id": "yang-grating-qd-microring-laser",
+      "title": "Single-Mode Control of High-Speed and Low-Threshold III-V/Si Quantum Dot Microring Lasers via Azimuthal Gratings",
+      "journal_id": "laser-photonics-reviews",
+      "year": 2026,
+      "published_on": "2026-12-09",
+      "url": "https://doi.org/10.1002/lpor.72329",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/lpor.72329",
+      "topic": "Fabricated III-V/Si quantum-dot microring lasers use an azimuthal grating for wavelength-selected single-mode emission and multi-GHz direct modulation; classical DWDM/co-packaging light source",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "id": "jiang-microring-quantum-metrology",
+      "title": "Optimizing all-pass microring resonators for high-precision continuous-variable quantum metrology",
+      "journal_id": "applied-physics-letters",
+      "year": 2026,
+      "published_on": "2026-12-08",
+      "url": "https://doi.org/10.1063/5.0364929",
+      "source": "https://pubs.aip.org/aip/apl/article/129/23/234002/3409925",
+      "topic": "Numerical quantum-Fisher-information comparison of Si, SiN and Hydex microrings for absorption sensing; coherent probes approach the precision bound, with no measured sensing demonstration",
+      "topics": [
+        "photonics",
+        "quantum"
+      ],
+      "verified_on": "2026-12-11"
     }
   ]
 }
