@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-11",
+  "updated_on": "2026-12-14",
   "entries": [
     {
       "id": "ofc-2027",
@@ -1405,7 +1405,9 @@
         "olszewski-two-tone-converter-tomography",
         "afsary-microring-passive-memory",
         "wei-tfln-broadband-conversion-coupler",
-        "liu-sic-color-center-collection"
+        "liu-sic-color-center-collection",
+        "heinsalu-lens-mirror-copackaging",
+        "yuan-wafer-sin-quantum-sources"
       ],
       "target_group": "core",
       "target_topic": null,
@@ -6553,6 +6555,35 @@
         "quantum"
       ],
       "verified_on": "2026-12-11"
+    },
+    {
+      "id": "heinsalu-lens-mirror-copackaging",
+      "title": "Low-loss and alignment-tolerant lens-mirror toward OE-FOWLP-based co-packaged optics",
+      "journal_id": "optics-express",
+      "year": 2026,
+      "published_on": "2026-12-11",
+      "url": "https://doi.org/10.1364/oe.614869",
+      "source": "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-25-49088",
+      "topic": "3D-printed lens-mirror demonstrates approximately 1-dB loss and relaxed alignment at 1310 nm; a coupling component toward fan-out wafer-level co-packaging, not a complete packaged system",
+      "topics": [
+        "photonics"
+      ],
+      "verified_on": "2026-12-14"
+    },
+    {
+      "id": "yuan-wafer-sin-quantum-sources",
+      "title": "8-inch wafer-scale silicon nitride fabrication for microring quantum light sources",
+      "journal_id": "optics-express",
+      "year": 2026,
+      "published_on": "2026-12-11",
+      "url": "https://doi.org/10.1364/oe.618625",
+      "source": "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-25-49171",
+      "topic": "8-inch SiN fabrication combines deposition stress release and composite hard-mask transfer; PDH-locked microrings demonstrate correlated photon-pair coincidences, with full-wafer source yield not established",
+      "topics": [
+        "photonics",
+        "quantum"
+      ],
+      "verified_on": "2026-12-14"
     }
   ]
 }
