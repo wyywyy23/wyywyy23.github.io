@@ -1,3 +1,4 @@
+<div class="publication-list">
 {% if include.recent %}
   {% assign groups = 'recent' | split: ',' %}
 {% else %}
@@ -41,3 +42,4 @@
   </ul>
 {% endfor %}
 {% if include.recent %}<p><a class="heading flip-title" href="{{ '/publications/' | relative_url }}">View all {{ site.data.publications.size }} publications →</a></p>{% endif %}
+</div>
