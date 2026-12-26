@@ -22,6 +22,23 @@
     "pdf": "files/parsonsSiliconPhotonicIntegration2026.pdf"
   },
   {
+    "id": "wuSiPAMSiliconPhotonic2026",
+    "type": "article",
+    "date": "2026-08",
+    "title": "SiPAM: Silicon Photonic Accelerated Memory Pooling Architecture",
+    "authors": [
+      "Zhenguo Wu",
+      "Yuyang Wang",
+      "Keren Bergman"
+    ],
+    "venue": "IEEE Micro",
+    "volume": "46",
+    "issue": "4",
+    "pages": "95-104",
+    "doi": "10.1109/MM.2026.3670009",
+    "pdf": "files/2332/Wu et al. - 2026 - SiPAM Silicon Photonic Accelerated Memory Pooling Architecture 1.pdf"
+  },
+  {
     "id": "cullenReconfigurableKerrCombEnhanced2026",
     "type": "inproceedings",
     "date": "2026-05-02",
@@ -110,23 +127,6 @@
     "pages": "M1E.4",
     "doi": "10.1364/OFC.2026.M1E.4",
     "pdf": "files/2351/Wang et al. - 2026 - On-Chip Programmable MZI-Based Fourier Synthesizer for Ultra-Broadband Kerr Comb Equalization.pdf"
-  },
-  {
-    "id": "wuSiPAMSiliconPhotonic2026",
-    "type": "article",
-    "date": "2026",
-    "title": "SiPAM: Silicon Photonic Accelerated Memory Pooling Architecture",
-    "authors": [
-      "Zhenguo Wu",
-      "Yuyang Wang",
-      "Keren Bergman"
-    ],
-    "venue": "IEEE Micro",
-    "volume": "",
-    "issue": "",
-    "pages": "1-10",
-    "doi": "10.1109/MM.2026.3670009",
-    "pdf": "files/2332/Wu et al. - 2026 - SiPAM Silicon Photonic Accelerated Memory Pooling Architecture 1.pdf"
   },
   {
     "id": "robinsonSiliconPhotonicDWDM2025",
@@ -321,7 +321,7 @@
     "venue": "Optics Letters",
     "volume": "50",
     "issue": "2",
-    "pages": "698",
+    "pages": "698-701",
     "doi": "10.1364/OL.546772",
     "pdf": "files/2364/Wang et al. - 2025 - Automated tuning of a ring-assisted MZI-based interleaver for Kerr frequency combs 1.pdf"
   },
@@ -389,7 +389,7 @@
     "venue": "Journal of Optical Communications and Networking",
     "volume": "16",
     "issue": "2",
-    "pages": "A157",
+    "pages": "A157-A168",
     "doi": "10.1364/JOCN.497372",
     "pdf": "files/2079/Wu et al. - 2024 - Flexible silicon photonic architecture for accelerating distributed deep learning.pdf"
   },
@@ -504,6 +504,29 @@
     "pdf": "files/2370/Michelogiannakis et al. - 2023 - Efficient Intra-Rack Resource Disaggregation for HPC Using Co-Packaged DWDM Photonics.pdf"
   },
   {
+    "id": "jamesProcessVariationAwareCompact2023",
+    "type": "article",
+    "date": "2023-05-01",
+    "title": "Process Variation-Aware Compact Model of Strip Waveguides for Photonic Circuit Simulation",
+    "authors": [
+      "Aneek James",
+      "Anthony Rizzo",
+      "Yuyang Wang",
+      "Asher Novick",
+      "Songli Wang",
+      "Robert Parsons",
+      "Kaylx Jang",
+      "Maarten Hattink",
+      "Keren Bergman"
+    ],
+    "venue": "Journal of Lightwave Technology",
+    "volume": "41",
+    "issue": "9",
+    "pages": "2801-2814",
+    "doi": "10.1109/JLT.2023.3238847",
+    "pdf": "files/2133/James et al. - 2023 - Process Variation-Aware Compact Model of Strip Waveguides for Photonic Circuit Simulation.pdf"
+  },
+  {
     "id": "wangScalableArchitectureSubpJ2023",
     "type": "inproceedings",
     "date": "2023-03-15",
@@ -529,29 +552,6 @@
     "pages": "55",
     "doi": "10.1117/12.2649506",
     "pdf": "files/2378/Wang et al. - 2023 - Scalable architecture for sub-pJb multi-Tbps comb-driven DWDM silicon photonic transceiver.pdf"
-  },
-  {
-    "id": "jamesProcessVariationAwareCompact2023",
-    "type": "article",
-    "date": "2023",
-    "title": "Process Variation-Aware Compact Model of Strip Waveguides for Photonic Circuit Simulation",
-    "authors": [
-      "Aneek James",
-      "Anthony Rizzo",
-      "Yuyang Wang",
-      "Asher Novick",
-      "Songli Wang",
-      "Robert Parsons",
-      "Kaylx Jang",
-      "Maarten Hattink",
-      "Keren Bergman"
-    ],
-    "venue": "Journal of Lightwave Technology",
-    "volume": "",
-    "issue": "",
-    "pages": "1-14",
-    "doi": "10.1109/JLT.2023.3238847",
-    "pdf": "files/2133/James et al. - 2023 - Process Variation-Aware Compact Model of Strip Waveguides for Photonic Circuit Simulation.pdf"
   },
   {
     "id": "wangDispersionEngineeredFabricationRobustSOI2023",
