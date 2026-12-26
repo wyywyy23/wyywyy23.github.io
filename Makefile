@@ -5,6 +5,8 @@ IMG_DIR ?= assets/img
 
 help:
 	@echo "Available targets:"
+	@echo "  make check-publications        # Preview Zotero My Publications changes"
+	@echo "  make sync-publications         # Update citations and PDFs locally (Zotero Local API and pdftotext)"
 	@echo "  make resize-images             # Generate/update responsive image variants under assets/img"
 	@echo "  make resize-images-force       # Regenerate all responsive image variants"
 	@echo "  make update-submodules         # Update icon submodules to latest release tags and stage them"
@@ -27,3 +29,10 @@ update-submodules-commit: update-submodules
 		ac_tag="$$(git -C assets/css/vendor/academicons describe --tags --exact-match)"; \
 		git commit -m "chore: update icon submodules (fontawesome $$fa_tag, academicons $$ac_tag)"; \
 	fi
+
+.PHONY: check-publications sync-publications
+check-publications:
+	$(PYTHON) scripts/sync_publications.py
+
+sync-publications:
+	$(PYTHON) scripts/sync_publications.py --write

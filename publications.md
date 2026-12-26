@@ -2,10 +2,10 @@
 layout: page
 title: Publications
 description: >
-  My semi-regularly updated list of publications.
-hide_description: false
+  Journal articles, conference proceedings and dissertation by Yuyang Wang.
+hide_description: true
 ---
 
-> For algorithmically-extracted metrics, check out my [Google Scholar](https://scholar.google.com/citations?user=HrJ7_4oAAAAJ&hl=en) page.
+[Google Scholar](https://scholar.google.com/citations?user=HrJ7_4oAAAAJ&hl=en) · [Download BibTeX](/assets/publications/publications.bib)
 
 {% include pub-list.html %}

@@ -1,130 +1,43 @@
-<!-- Load the BibTEX-js library -->
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/pcooksey/bibtex-js@1.0.0/src/bibtex_js.js"></script>
-
-<!-- <script type="text/javascript">
-    document.addEventListener("DOMContentLoaded", function() {
-        setTimeout(function() {
-            $('span.first:contains("Yuyang")').each(function () {
-                if ($(this).next('span.last:contains("Wang")').length) {
-                    $(this).add($(this).next('span.last')).wrapAll('<a href="/about/"></a>');
-                }
-            });
-        }, 1000);
-    });
-</script>
-
-<script type="text/javascript">
-    document.addEventListener("DOMContentLoaded", function() {
-        setTimeout(function() {
-            $('span.first:contains("Y.")').each(function () {
-                if ($(this).next('span.last:contains("Wang")').length) {
-                    $(this).add($(this).next('span.last')).wrapAll('<a href="/about/"></a>');
-                }
-            });
-        }, 1000);
-    });
-</script> -->
-
-<!-- Custom style -->
+{% if include.recent %}
+  {% assign groups = 'recent' | split: ',' %}
+{% else %}
+  {% assign groups = 'article,inproceedings,phdthesis' | split: ',' %}
+{% endif %}
 <style>
-    [class="Yuyang Wang"] {
-        font-weight: 700;
-        /* text-decoration: underline; */
-    }
-    [class="Y. Wang"] {
-        font-weight: 700;
-        /* text-decoration: underline; */
-    }
-    [class="title"]{
-        font-size: calc(100% - 1pt);
-        font-weight: 700;
-    }
-    [class="author"], [class="journal"], [class="volume"], [class="number"], [class="booktitle"], [class="publisher"], [class="institution"], [class="pages"], [class="school"], [class="month"], [class="year"], [class="doi"], [class="file"] {
-        font-size: calc(100% - 2pt);
-    }
-    [class="minus2pt"] {
-        font-size: calc(100% - 2pt);
-    }
+  .pub-list { list-style:none; padding:0; margin:0 0 1.5rem }
+  .pub-list > li { margin:0 0 1.35rem; line-height:1.48; overflow-wrap:anywhere; scroll-margin-top:5rem }
+  .pub-list .pub-title { font-weight:700; font-size:.98rem }
+  .pub-authors, .pub-venue { font-size:.88rem }
+  .pub-authors { margin:.18rem 0 }
+  .pub-links { display:flex; flex-wrap:wrap; align-items:baseline; gap:.18rem 1rem; font-size:.82rem; margin-top:.22rem }
+  .pub-links a { max-width:100% }
+  .pub-links .pdf { font-weight:700 }
+  .pub-heading small { font-weight:400; font-size:.72em; margin-left:.3em }
 </style>
-
-<!-- Load the bib file -->
-<bibtex src="/assets/publications/publications.bib"></bibtex>
-
-<!-- Display publication list -->
-<div class="bibtex_structure">
-	<div class="sections bibtextypekey">
-		<div class="section book|incollection">
-			<h3>Books and Book Chapters</h3>
-            <hr>
-			<div class="sort date" extra="DESC date">
-				<div class="templates"></div>
-			</div>
-		</div>
-        <div class="section preprint">
-			<h3>Preprints</h3>
-            <hr>
-			<div class="sort date" extra="DESC date">
-				<div class="templates"></div>
-			</div>
-		</div>
-		<div class="section article">
-			<h3>Journal Articles</h3>
-            <hr>
-			<div class="sort date" extra="DESC date">
-				<div class="templates"></div>
-			</div>
-		</div>
-		<div class="section inproceedings">
-			<h3>Conference Proceedings</h3>
-            <hr>
-			<div class="sort date" extra="DESC date">
-				<div class="templates"></div>
-			</div>
-		</div>
-        <div class="section phdthesis|mastersthesis|bachelorsthesis">
-			<h3>Dissertation</h3>
-            <hr>
-			<div class="sort date" extra="DESC date">
-				<div class="templates"></div>
-			</div>
-		</div>
-		<div class="section misc|techreport">
-			<h3>Other Publications</h3>
-            <hr>
-			<div class="sort date" extra="DESC date">
-				<div class="templates"></div>
-			</div>
-		</div>
-	</div>
-</div>
-
-<div id="bibtex_display">
-	<div class="bibtex_template">
-		<p>
-			<div class="if title">
-				<div class="offset-anchor-sm"><div class="bibtexVar" id="+BIBTEXKEY+" extra="BIBTEXKEY"></div></div><a class="bibtexVar" href="#+BIBTEXKEY+" extra="BIBTEXKEY"><strong><span class="title"></span></strong></a>
-            </div>
-            <div class="if author">
-                <span class="author"></span>
-            </div>
-            <div>
-			    <span class="if journal"><em><span class="journal"></span></em></span>
-			    <span class="if volume"><strong><span class="volume"></span></strong></span>
-			    <span class="if number"><span class="minus2pt">(</span><span class="number"></span><span class="minus2pt">),</span></span>
-                <span class="if booktitle"><em><span class="booktitle"></span><span class="minus2pt">,</span></em></span>
-			    <span class="if publisher"><em><span class="publisher"></span><span class="minus2pt">,</span></em></span>
-			    <span class="if institution"><span class="institution"></span><span class="minus2pt">,</span></span>
-			    <span class="if pages"><span class="pages"></span><span class="minus2pt">,</span></span>
-                <span class="if school"><span class="school"></span><span class="minus2pt">,</span></span>
-			    <span class="if month"><span class="month"></span><span class="minus2pt">,</span></span>
-			    <span class="if year"><span class="year"></span><span class="minus2pt">.</span></span>
-            </div>
-			<span class="if doi">
-                <span><a class="bibtexVar" href="http://dx.doi.org/+DOI+" extra="doi" target="_blank"><i class="ai ai-doi ai-xs"></i>&nbsp;<span class="doi"></span></a>&nbsp;</span>
-			</span>
-            <span class="if file">
-                <span><a class="bibtexVar" href="/assets/publications/+FILE+" extra="file" target="_blank"><i class="fa-solid fa-file-pdf fa-fw fa-xs"></i></a></span>
-			</span>
-		</p>
-	</div>
-</div>
+{% for group in groups %}
+  {% if group == 'recent' %}
+    {% assign papers = site.data.publications | slice: 0, 5 %}
+  {% else %}
+    {% assign papers = site.data.publications | where: 'type', group %}
+    {% case group %}
+      {% when 'article' %}{% assign heading = 'Journal Articles' %}
+      {% when 'inproceedings' %}{% assign heading = 'Conference Proceedings' %}
+      {% when 'phdthesis' %}{% assign heading = 'Dissertation' %}
+    {% endcase %}
+    {% if papers.size > 0 %}<h2 class="pub-heading" id="{{ group }}">{{ heading }} <small>({{ papers.size }})</small></h2>{% endif %}
+  {% endif %}
+  <ul class="pub-list">
+    {% for paper in papers %}
+      <li id="{{ paper.id | escape }}">
+        <a class="pub-title" href="{{ '/publications/' | relative_url }}#{{ paper.id | escape }}">{{ paper.title | escape }}</a>
+        <div class="pub-authors">{% for name in paper.authors %}{% if name == 'Yuyang Wang' or name == 'Y. Wang' %}<strong>{{ name | escape }}</strong>{% else %}{{ name | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</div>
+        <div class="pub-venue"><em>{{ paper.venue | escape }}</em>{% if paper.volume != '' %} <strong>{{ paper.volume | escape }}</strong>{% endif %}{% if paper.issue != '' %}({{ paper.issue | escape }}){% endif %}{% if paper.pages != '' %}, {{ paper.pages | replace: '-', '–' | escape }}{% endif %} ({{ paper.date | slice: 0, 4 }}).</div>
+        <div class="pub-links">
+          <a class="pdf" href="{{ '/assets/publications/' | append: paper.pdf | relative_url | uri_escape }}" aria-label="PDF for {{ paper.title | escape }}"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF</a>
+          {% if paper.doi != '' %}<a href="https://doi.org/{{ paper.doi | escape }}">DOI {{ paper.doi | escape }}</a>{% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+{% endfor %}
+{% if include.recent %}<p><a class="heading flip-title" href="{{ '/publications/' | relative_url }}">View all {{ site.data.publications.size }} publications →</a></p>{% endif %}
